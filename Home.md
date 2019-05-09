@@ -16,6 +16,7 @@ idag har jag vallt ett färg tema. och börjat applicera det samt stylea sidan s
 jag har stylat sidan hemma och även ändrat om skisser för att få allt att bli estetiskt mer atraktivt och tilltalande.
 detta har jag gjort genom att byta mina acent färger samt att inte ha så hög border-radius. boxarna har blivit mer fyrkantiga istället för elipser pga detta. jag har även inplimenterat domskript med jquary och fått en funktionel hamburgemeny samt en box som dyker upp när man hovrar över en annan. så idag har jag fortssat med detta: nya skisser länk 2. allt är inte fixat med dem men man kan se idean. 
 den andra delsidan fins nu men inehäller inte direkt något funktionelt eller snyggt. css är och domskriptet är koplade till båda html filer. 
+jag hade stora problem med "next" och "next-like" då jag försökte fixa des stolekar så de alltid är runda och har en laom stolek. jag har testat använd amin och max hight och whith för att återgärda och olika enigheter som % vw vh fr rem. men lykades inte riktigt. så får fortsätta med det. behöver även redigera lite hundbilder i psd med en mask och färdigställa sida 2. samt inpklementera så att det går att bläddra mellan mina bilder. documentation har varit ett annat problem i arbetet då jag inte vet vad jag ska sriva eller hur.
 ###skisser:
 https://www.figma.com/file/McinP3wSpuvybdH2CTAXLABf/Untitled?node-id=1%3A2 
 https://www.figma.com/file/McinP3wSpuvybdH2CTAXLABf/Untitled?node-id=2%3A33
