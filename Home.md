@@ -12,6 +12,10 @@ skapade ett cover, och fick det att fungera så att det försvinner när man kli
 idag har jag vallt ett färg tema. och börjat applicera det samt stylea sidan så att jag har en grund. jag har försökt att inte avända pixlar utan % för att sidan ska vara anpassningsbar för olka telefoner. det jag måste göra är att:
  skapa en meny i hörnet, koppla den till sidor, få knappar att funka så man kan blädra mellan minst 3 bilder, lägga in 
  material icons och stylea. 
-
+## lektion 5 05/09
+jag har stylat sidan hemma och även ändrat om skisser för att få allt att bli estetiskt mer atraktivt och tilltalande.
+detta har jag gjort genom att byta mina acent färger samt att inte ha så hög border-radius. boxarna har blivit mer fyrkantiga istället för elipser pga detta. jag har även inplimenterat domskript med jquary och fått en funktionel hamburgemeny samt en box som dyker upp när man hovrar över en annan. så idag har jag fortssat med detta: nya skisser länk 2. allt är inte fixat med dem men man kan se idean. 
+den andra delsidan fins nu men inehäller inte direkt något funktionelt eller snyggt. css är och domskriptet är koplade till båda html filer. 
 ###skisser:
 https://www.figma.com/file/McinP3wSpuvybdH2CTAXLABf/Untitled?node-id=1%3A2 
+https://www.figma.com/file/McinP3wSpuvybdH2CTAXLABf/Untitled?node-id=2%3A33
